@@ -1,0 +1,286 @@
+{
+  "duration_seconds_requested": 300,
+  "settings": {
+    "max_batch_size": 1,
+    "detector_device": "0",
+    "detector_image_size": 960,
+    "detector_confidence": 0.25,
+    "detector_iou": 0.4,
+    "detector_half": false,
+    "viewer_fps": 2.0,
+    "frame_buffer_size": 1,
+    "scheduler_poll_ms": 2
+  },
+  "target_fps": {
+    "camera_01": 6.0,
+    "camera_02": 6.0,
+    "camera_03": 6.0,
+    "camera_04": 6.0,
+    "camera_05": 6.0,
+    "camera_06": 6.0
+  },
+  "model_sha256": "d691f8d5e7709d2065b18a0e2bd75deaf08f6115cc0295cc3de7d0fd2eabcdae",
+  "measurement_seconds": 300.0,
+  "samples": [
+    {
+      "elapsed_seconds": 10.0,
+      "all_online_fresh": true,
+      "max_buffer_length": 1,
+      "reconnect_delta": 0
+    },
+    {
+      "elapsed_seconds": 20.0,
+      "all_online_fresh": true,
+      "max_buffer_length": 1,
+      "reconnect_delta": 0
+    },
+    {
+      "elapsed_seconds": 30.0,
+      "all_online_fresh": true,
+      "max_buffer_length": 1,
+      "reconnect_delta": 0
+    },
+    {
+      "elapsed_seconds": 40.0,
+      "all_online_fresh": true,
+      "max_buffer_length": 1,
+      "reconnect_delta": 0
+    },
+    {
+      "elapsed_seconds": 50.0,
+      "all_online_fresh": true,
+      "max_buffer_length": 1,
+      "reconnect_delta": 0
+    },
+    {
+      "elapsed_seconds": 60.01500000000033,
+      "all_online_fresh": true,
+      "max_buffer_length": 1,
+      "reconnect_delta": 0
+    },
+    {
+      "elapsed_seconds": 70.01500000000033,
+      "all_online_fresh": true,
+      "max_buffer_length": 1,
+      "reconnect_delta": 0
+    },
+    {
+      "elapsed_seconds": 80.01500000000033,
+      "all_online_fresh": true,
+      "max_buffer_length": 1,
+      "reconnect_delta": 0
+    },
+    {
+      "elapsed_seconds": 90.01500000000033,
+      "all_online_fresh": true,
+      "max_buffer_length": 1,
+      "reconnect_delta": 0
+    },
+    {
+      "elapsed_seconds": 100.01500000000033,
+      "all_online_fresh": true,
+      "max_buffer_length": 1,
+      "reconnect_delta": 0
+    },
+    {
+      "elapsed_seconds": 110.01500000000033,
+      "all_online_fresh": true,
+      "max_buffer_length": 1,
+      "reconnect_delta": 0
+    },
+    {
+      "elapsed_seconds": 120.01500000000033,
+      "all_online_fresh": true,
+      "max_buffer_length": 1,
+      "reconnect_delta": 0
+    },
+    {
+      "elapsed_seconds": 130.01500000000033,
+      "all_online_fresh": true,
+      "max_buffer_length": 1,
+      "reconnect_delta": 0
+    },
+    {
+      "elapsed_seconds": 140.03099999999995,
+      "all_online_fresh": true,
+      "max_buffer_length": 1,
+      "reconnect_delta": 0
+    },
+    {
+      "elapsed_seconds": 150.03099999999995,
+      "all_online_fresh": true,
+      "max_buffer_length": 1,
+      "reconnect_delta": 0
+    },
+    {
+      "elapsed_seconds": 160.03099999999995,
+      "all_online_fresh": true,
+      "max_buffer_length": 1,
+      "reconnect_delta": 0
+    },
+    {
+      "elapsed_seconds": 170.03099999999995,
+      "all_online_fresh": true,
+      "max_buffer_length": 1,
+      "reconnect_delta": 0
+    },
+    {
+      "elapsed_seconds": 180.03099999999995,
+      "all_online_fresh": true,
+      "max_buffer_length": 1,
+      "reconnect_delta": 0
+    },
+    {
+      "elapsed_seconds": 190.03099999999995,
+      "all_online_fresh": true,
+      "max_buffer_length": 1,
+      "reconnect_delta": 0
+    },
+    {
+      "elapsed_seconds": 200.03099999999995,
+      "all_online_fresh": true,
+      "max_buffer_length": 1,
+      "reconnect_delta": 0
+    },
+    {
+      "elapsed_seconds": 210.03099999999995,
+      "all_online_fresh": true,
+      "max_buffer_length": 1,
+      "reconnect_delta": 0
+    },
+    {
+      "elapsed_seconds": 220.03099999999995,
+      "all_online_fresh": true,
+      "max_buffer_length": 1,
+      "reconnect_delta": 0
+    },
+    {
+      "elapsed_seconds": 230.03099999999995,
+      "all_online_fresh": true,
+      "max_buffer_length": 1,
+      "reconnect_delta": 0
+    },
+    {
+      "elapsed_seconds": 240.03099999999995,
+      "all_online_fresh": true,
+      "max_buffer_length": 1,
+      "reconnect_delta": 0
+    },
+    {
+      "elapsed_seconds": 250.03099999999995,
+      "all_online_fresh": true,
+      "max_buffer_length": 1,
+      "reconnect_delta": 0
+    },
+    {
+      "elapsed_seconds": 260.0470000000005,
+      "all_online_fresh": true,
+      "max_buffer_length": 1,
+      "reconnect_delta": 0
+    },
+    {
+      "elapsed_seconds": 270.0470000000005,
+      "all_online_fresh": true,
+      "max_buffer_length": 1,
+      "reconnect_delta": 0
+    },
+    {
+      "elapsed_seconds": 280.0470000000005,
+      "all_online_fresh": true,
+      "max_buffer_length": 1,
+      "reconnect_delta": 0
+    },
+    {
+      "elapsed_seconds": 290.0470000000005,
+      "all_online_fresh": true,
+      "max_buffer_length": 1,
+      "reconnect_delta": 0
+    },
+    {
+      "elapsed_seconds": 300.0,
+      "all_online_fresh": true,
+      "max_buffer_length": 1,
+      "reconnect_delta": 0
+    }
+  ],
+  "metrics": {
+    "state": "running",
+    "error": null,
+    "inference_errors": 0,
+    "total_inference_fps": 30.726666666666667,
+    "last_batch_size": 1,
+    "last_inference_latency_ms": 24.099199999909615,
+    "average_inference_latency_ms": 25.18956609999441,
+    "p50_inference_latency_ms": 23.902199999611184,
+    "p95_inference_latency_ms": 35.00570000051084,
+    "average_frame_age_ms": 27.109999999991487,
+    "p95_frame_age_ms": 78.00000000042928,
+    "average_batch_size": 1.0,
+    "average_scheduler_collect_ms": 0.04278170000452519,
+    "average_annotation_ms": 16.126654700009567,
+    "p95_annotation_ms": 22.377599999344966,
+    "p95_end_to_end_ms": 109.99999999967258,
+    "idle_wait_count": 798,
+    "idle_wait_ms": 7913.62250000202,
+    "annotation_skipped": 6207,
+    "cameras": {
+      "camera_01": {
+        "submitted": 1526,
+        "processed": 1526,
+        "actual_ai_fps": 5.086666666666667,
+        "stale_dropped": 0,
+        "detections": 1558
+      },
+      "camera_02": {
+        "submitted": 1539,
+        "processed": 1539,
+        "actual_ai_fps": 5.13,
+        "stale_dropped": 0,
+        "detections": 63
+      },
+      "camera_03": {
+        "submitted": 1537,
+        "processed": 1537,
+        "actual_ai_fps": 5.123333333333333,
+        "stale_dropped": 0,
+        "detections": 10044
+      },
+      "camera_04": {
+        "submitted": 1538,
+        "processed": 1537,
+        "actual_ai_fps": 5.123333333333333,
+        "stale_dropped": 0,
+        "detections": 0
+      },
+      "camera_05": {
+        "submitted": 1540,
+        "processed": 1540,
+        "actual_ai_fps": 5.133333333333334,
+        "stale_dropped": 0,
+        "detections": 1389
+      },
+      "camera_06": {
+        "submitted": 1539,
+        "processed": 1539,
+        "actual_ai_fps": 5.13,
+        "stale_dropped": 0,
+        "detections": 0
+      }
+    }
+  },
+  "minimum_camera_fps": 5.086666666666667,
+  "http": {
+    "/viewer": 200,
+    "/metrics": 200,
+    "/cameras": 200,
+    "/cameras/camera_01/snapshot": 200,
+    "/cameras/camera_02/snapshot": 200,
+    "/cameras/camera_03/snapshot": 200,
+    "/cameras/camera_04/snapshot": 200,
+    "/cameras/camera_05/snapshot": 200,
+    "/cameras/camera_06/snapshot": 200
+  },
+  "strict_performance_pass": true,
+  "stability_pass": true,
+  "shutdown_pass": true
+}

@@ -1,0 +1,101 @@
+{
+  "instructions": "Set reviewed=true, scene_tags, and plate_boxes=[x1,y1,x2,y2] from raw RTSP image.",
+  "frames": [
+    {
+      "raw_image": "camera_01_r1_f522_raw.jpg",
+      "camera_id": "camera_01",
+      "frame_seq": 522,
+      "reviewed": false,
+      "scene_tags": [],
+      "plate_boxes": []
+    },
+    {
+      "raw_image": "camera_01_r2_f597_raw.jpg",
+      "camera_id": "camera_01",
+      "frame_seq": 597,
+      "reviewed": false,
+      "scene_tags": [],
+      "plate_boxes": []
+    },
+    {
+      "raw_image": "camera_02_r1_f420_raw.jpg",
+      "camera_id": "camera_02",
+      "frame_seq": 420,
+      "reviewed": false,
+      "scene_tags": [],
+      "plate_boxes": []
+    },
+    {
+      "raw_image": "camera_02_r2_f496_raw.jpg",
+      "camera_id": "camera_02",
+      "frame_seq": 496,
+      "reviewed": false,
+      "scene_tags": [],
+      "plate_boxes": []
+    },
+    {
+      "raw_image": "camera_03_r1_f10_raw.jpg",
+      "camera_id": "camera_03",
+      "frame_seq": 10,
+      "reviewed": false,
+      "scene_tags": [],
+      "plate_boxes": []
+    },
+    {
+      "raw_image": "camera_03_r2_f85_raw.jpg",
+      "camera_id": "camera_03",
+      "frame_seq": 85,
+      "reviewed": false,
+      "scene_tags": [],
+      "plate_boxes": []
+    },
+    {
+      "raw_image": "camera_04_r1_f308_raw.jpg",
+      "camera_id": "camera_04",
+      "frame_seq": 308,
+      "reviewed": false,
+      "scene_tags": [],
+      "plate_boxes": []
+    },
+    {
+      "raw_image": "camera_04_r2_f383_raw.jpg",
+      "camera_id": "camera_04",
+      "frame_seq": 383,
+      "reviewed": false,
+      "scene_tags": [],
+      "plate_boxes": []
+    },
+    {
+      "raw_image": "camera_05_r1_f89_raw.jpg",
+      "camera_id": "camera_05",
+      "frame_seq": 89,
+      "reviewed": false,
+      "scene_tags": [],
+      "plate_boxes": []
+    },
+    {
+      "raw_image": "camera_05_r2_f164_raw.jpg",
+      "camera_id": "camera_05",
+      "frame_seq": 164,
+      "reviewed": false,
+      "scene_tags": [],
+      "plate_boxes": []
+    },
+    {
+      "raw_image": "camera_06_r1_f186_raw.jpg",
+      "camera_id": "camera_06",
+      "frame_seq": 186,
+      "reviewed": false,
+      "scene_tags": [],
+      "plate_boxes": []
+    },
+    {
+      "raw_image": "camera_06_r2_f261_raw.jpg",
+      "camera_id": "camera_06",
+      "frame_seq": 261,
+      "reviewed": false,
+      "scene_tags": [],
+      "plate_boxes": []
+    }
+  ]
+}

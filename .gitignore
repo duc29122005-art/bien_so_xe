@@ -1,0 +1,13 @@
+.env
+.venv/
+.venv-gpu/
+__pycache__/
+*.py[cod]
+data/*.avi
+data/*.mp4
+data/*.jsonl
+docs/benchmarks/source-probes.csv
+.review_sprint01/
+models/*.pt
+models/*.onnx
+models/*.engine

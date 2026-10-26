@@ -1,0 +1,166 @@
+{
+  "source_type": "rtsp",
+  "profile": "fast",
+  "image_size": 960,
+  "confidence": 0.25,
+  "batch_size_configured": 8,
+  "camera_count": 6,
+  "target_fps": 5.0,
+  "device": "0",
+  "duration_seconds": 10.0,
+  "metrics": {
+    "state": "running",
+    "error": null,
+    "inference_errors": 0,
+    "total_inference_fps": 27.228460697619578,
+    "last_batch_size": 4,
+    "last_inference_latency_ms": 94.22830000403337,
+    "average_inference_latency_ms": 66.36659450321152,
+    "p50_inference_latency_ms": 52.28430000715889,
+    "p95_inference_latency_ms": 91.92470001289621,
+    "average_frame_age_ms": 22.31021897931478,
+    "p95_frame_age_ms": 47.0000000204891,
+    "average_batch_size": 3.010989010989011,
+    "cameras": {
+      "camera_01": {
+        "submitted": 46,
+        "processed": 46,
+        "actual_ai_fps": 4.571201430987228,
+        "stale_dropped": 0
+      },
+      "camera_02": {
+        "submitted": 46,
+        "processed": 46,
+        "actual_ai_fps": 4.571201430987228,
+        "stale_dropped": 0
+      },
+      "camera_03": {
+        "submitted": 46,
+        "processed": 45,
+        "actual_ai_fps": 4.471827486835332,
+        "stale_dropped": 0
+      },
+      "camera_04": {
+        "submitted": 46,
+        "processed": 46,
+        "actual_ai_fps": 4.571201430987228,
+        "stale_dropped": 0
+      },
+      "camera_05": {
+        "submitted": 46,
+        "processed": 46,
+        "actual_ai_fps": 4.571201430987228,
+        "stale_dropped": 0
+      },
+      "camera_06": {
+        "submitted": 46,
+        "processed": 45,
+        "actual_ai_fps": 4.471827486835332,
+        "stale_dropped": 0
+      }
+    }
+  },
+  "camera_statuses": [
+    {
+      "camera_id": "camera_01",
+      "name": "Gate 1",
+      "nvr_id": "NVR-01",
+      "source_type": "rtsp",
+      "enabled": true,
+      "online": true,
+      "state": "online",
+      "frames_received": 756,
+      "received_fps": 23.53,
+      "dropped_frames": 755,
+      "reconnect_count": 0,
+      "last_frame_at": 1792746640.318486,
+      "last_error": null
+    },
+    {
+      "camera_id": "camera_02",
+      "name": "Gate 2",
+      "nvr_id": "NVR-01",
+      "source_type": "rtsp",
+      "enabled": true,
+      "online": true,
+      "state": "online",
+      "frames_received": 669,
+      "received_fps": 20.82,
+      "dropped_frames": 668,
+      "reconnect_count": 0,
+      "last_frame_at": 1792746640.3165255,
+      "last_error": null
+    },
+    {
+      "camera_id": "camera_03",
+      "name": "Channel 3",
+      "nvr_id": "NVR-01",
+      "source_type": "rtsp",
+      "enabled": true,
+      "online": true,
+      "state": "online",
+      "frames_received": 260,
+      "received_fps": 8.09,
+      "dropped_frames": 259,
+      "reconnect_count": 0,
+      "last_frame_at": 1792746640.318486,
+      "last_error": null
+    },
+    {
+      "camera_id": "camera_04",
+      "name": "Channel 4",
+      "nvr_id": "NVR-01",
+      "source_type": "rtsp",
+      "enabled": true,
+      "online": true,
+      "state": "online",
+      "frames_received": 557,
+      "received_fps": 17.34,
+      "dropped_frames": 556,
+      "reconnect_count": 0,
+      "last_frame_at": 1792746640.3403966,
+      "last_error": null
+    },
+    {
+      "camera_id": "camera_05",
+      "name": "Channel 5",
+      "nvr_id": "NVR-01",
+      "source_type": "rtsp",
+      "enabled": true,
+      "online": true,
+      "state": "online",
+      "frames_received": 338,
+      "received_fps": 10.52,
+      "dropped_frames": 337,
+      "reconnect_count": 0,
+      "last_frame_at": 1792746640.3529522,
+      "last_error": null
+    },
+    {
+      "camera_id": "camera_06",
+      "name": "Channel 6",
+      "nvr_id": "NVR-01",
+      "source_type": "rtsp",
+      "enabled": true,
+      "online": true,
+      "state": "online",
+      "frames_received": 436,
+      "received_fps": 13.57,
+      "dropped_frames": 435,
+      "reconnect_count": 0,
+      "last_frame_at": 1792746640.3722346,
+      "last_error": null
+    }
+  ],
+  "gpu": {
+    "samples": [
+      {
+        "utilization_percent": 73.0,
+        "memory_used_mib": 1123.0
+      }
+    ],
+    "average_utilization_percent": 73.0,
+    "peak_memory_used_mib": 1123.0
+  },
+  "system_cpu_percent_at_end": 46.8
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "image_size": 960,
+    "confidence": 0.25,
+    "reviewed_frames": 1,
+    "evaluated_frames": 1,
+    "unlabeled_frames": 179,
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "iou_threshold": 0.5,
+    "cameras": {
+      "camera_01": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  },
+  {
+    "image_size": 1280,
+    "confidence": 0.1,
+    "reviewed_frames": 1,
+    "evaluated_frames": 1,
+    "unlabeled_frames": 179,
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "iou_threshold": 0.5,
+    "cameras": {
+      "camera_01": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  },
+  {
+    "image_size": 1600,
+    "confidence": 0.1,
+    "reviewed_frames": 1,
+    "evaluated_frames": 1,
+    "unlabeled_frames": 179,
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "iou_threshold": 0.5,
+    "cameras": {
+      "camera_01": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    }
+  }
+]

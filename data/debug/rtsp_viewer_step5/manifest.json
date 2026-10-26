@@ -1,0 +1,267 @@
+{
+  "created_at": "2026-10-23T09:40:05.216378+00:00",
+  "device": "0",
+  "elapsed_seconds": 22.60899999999674,
+  "worker_metrics": {
+    "state": "running",
+    "error": null,
+    "inference_errors": 0,
+    "total_inference_fps": 11.809456411165398,
+    "last_batch_size": 1,
+    "last_inference_latency_ms": 29.46190000511706,
+    "average_inference_latency_ms": 73.26593021728206,
+    "p50_inference_latency_ms": 50.62190000899136,
+    "p95_inference_latency_ms": 70.85389998974279,
+    "average_frame_age_ms": 24.917602996439552,
+    "p95_frame_age_ms": 62.000000005355105,
+    "average_batch_size": 1.920863309352518,
+    "average_scheduler_collect_ms": 0.05808561138319615,
+    "average_annotation_ms": 18.610796702137872,
+    "p95_annotation_ms": 21.747499995399266,
+    "p95_end_to_end_ms": 141.00000000325963,
+    "idle_wait_count": 494,
+    "idle_wait_ms": 6868.009400204755,
+    "annotation_skipped": 176,
+    "cameras": {
+      "camera_01": {
+        "submitted": 78,
+        "processed": 78,
+        "actual_ai_fps": 3.4499535583179815,
+        "stale_dropped": 1,
+        "detections": 146
+      },
+      "camera_02": {
+        "submitted": 77,
+        "processed": 77,
+        "actual_ai_fps": 3.4057233844933923,
+        "stale_dropped": 0,
+        "detections": 0
+      },
+      "camera_03": {
+        "submitted": 2,
+        "processed": 2,
+        "actual_ai_fps": 0.08846034764917901,
+        "stale_dropped": 0,
+        "detections": 16
+      },
+      "camera_04": {
+        "submitted": 60,
+        "processed": 59,
+        "actual_ai_fps": 2.6095802556507808,
+        "stale_dropped": 0,
+        "detections": 0
+      },
+      "camera_05": {
+        "submitted": 17,
+        "processed": 16,
+        "actual_ai_fps": 0.7076827811934321,
+        "stale_dropped": 0,
+        "detections": 32
+      },
+      "camera_06": {
+        "submitted": 36,
+        "processed": 35,
+        "actual_ai_fps": 1.5480560838606328,
+        "stale_dropped": 0,
+        "detections": 0
+      }
+    }
+  },
+  "frames": [
+    {
+      "camera_id": "camera_01",
+      "source_type": "rtsp",
+      "frame_seq": 529,
+      "width": 1920,
+      "height": 1080,
+      "detections": [
+        {
+          "bbox": [
+            662.57421875,
+            656.9509887695312,
+            731.133056640625,
+            719.1983032226562
+          ],
+          "confidence": 0.5140706300735474,
+          "class_id": 0
+        },
+        {
+          "bbox": [
+            835.79248046875,
+            159.69189453125,
+            868.8778076171875,
+            181.8682861328125
+          ],
+          "confidence": 0.3378402888774872,
+          "class_id": 0
+        }
+      ],
+      "inference_latency_ms": 51.46059999242425,
+      "updated_at": "2026-10-23T09:40:05.327727+00:00",
+      "jpeg_file": "camera_01_frame_529.jpg",
+      "jpeg_sha256": "29eeaaf64e7c9264e4ec109272b3a7852afb9d064beee0e23f295863c6cb2607"
+    },
+    {
+      "camera_id": "camera_02",
+      "source_type": "rtsp",
+      "frame_seq": 422,
+      "width": 1920,
+      "height": 1080,
+      "detections": [],
+      "inference_latency_ms": 48.68109998642467,
+      "updated_at": "2026-10-23T09:40:05.730790+00:00",
+      "jpeg_file": "camera_02_frame_422.jpg",
+      "jpeg_sha256": "2238531e72c019718e412439bd0e6c2a99c424f0e0f0c86e12407a331ac182f3"
+    },
+    {
+      "camera_id": "camera_03",
+      "source_type": "rtsp",
+      "frame_seq": 2,
+      "width": 1920,
+      "height": 1080,
+      "detections": [
+        {
+          "bbox": [
+            277.67913818359375,
+            1010.03466796875,
+            341.86773681640625,
+            1071.43310546875
+          ],
+          "confidence": 0.7212777137756348,
+          "class_id": 0
+        },
+        {
+          "bbox": [
+            744.7574462890625,
+            888.6055908203125,
+            797.8441162109375,
+            935.9730224609375
+          ],
+          "confidence": 0.6847231388092041,
+          "class_id": 0
+        },
+        {
+          "bbox": [
+            915.3239135742188,
+            853.6329345703125,
+            957.7755737304688,
+            894.2794189453125
+          ],
+          "confidence": 0.493964284658432,
+          "class_id": 0
+        },
+        {
+          "bbox": [
+            473.85870361328125,
+            991.1595458984375,
+            534.285400390625,
+            1049.5428466796875
+          ],
+          "confidence": 0.48417356610298157,
+          "class_id": 0
+        },
+        {
+          "bbox": [
+            841.6539306640625,
+            863.4736328125,
+            887.5050048828125,
+            908.8060302734375
+          ],
+          "confidence": 0.440135657787323,
+          "class_id": 0
+        },
+        {
+          "bbox": [
+            1044.147705078125,
+            815.9017944335938,
+            1079.570068359375,
+            850.1726684570312
+          ],
+          "confidence": 0.407914400100708,
+          "class_id": 0
+        },
+        {
+          "bbox": [
+            587.1875610351562,
+            954.4981079101562,
+            640.5636596679688,
+            1013.8955688476562
+          ],
+          "confidence": 0.3195587694644928,
+          "class_id": 0
+        },
+        {
+          "bbox": [
+            130.57376098632812,
+            1039.228271484375,
+            191.83218383789062,
+            1080.0
+          ],
+          "confidence": 0.2906004786491394,
+          "class_id": 0
+        }
+      ],
+      "inference_latency_ms": 40.008299984037876,
+      "updated_at": "2026-10-23T09:40:05.570467+00:00",
+      "jpeg_file": "camera_03_frame_2.jpg",
+      "jpeg_sha256": "c9e1ac09c258c4991b42a832ecd5903fdfdbe381c7e7126a3f4dce7cf3cdb131"
+    },
+    {
+      "camera_id": "camera_04",
+      "source_type": "rtsp",
+      "frame_seq": 295,
+      "width": 1920,
+      "height": 1080,
+      "detections": [],
+      "inference_latency_ms": 65.5681999924127,
+      "updated_at": "2026-10-23T09:40:05.235084+00:00",
+      "jpeg_file": "camera_04_frame_295.jpg",
+      "jpeg_sha256": "3b8f3248e6dbc94ad719da2b26f1c719aea9daa3cd0ecb1390b8273b392a8a3e"
+    },
+    {
+      "camera_id": "camera_05",
+      "source_type": "rtsp",
+      "frame_seq": 85,
+      "width": 1920,
+      "height": 1080,
+      "detections": [
+        {
+          "bbox": [
+            1527.4949951171875,
+            625.0179443359375,
+            1590.2169189453125,
+            674.6488037109375
+          ],
+          "confidence": 0.6742605566978455,
+          "class_id": 0
+        },
+        {
+          "bbox": [
+            1337.5484619140625,
+            435.1955871582031,
+            1380.5433349609375,
+            469.7588806152344
+          ],
+          "confidence": 0.6170455813407898,
+          "class_id": 0
+        }
+      ],
+      "inference_latency_ms": 70.58070000493899,
+      "updated_at": "2026-10-23T09:40:05.663380+00:00",
+      "jpeg_file": "camera_05_frame_85.jpg",
+      "jpeg_sha256": "2bb2f0c48db8391ca23d977b486fd5631a19cc4abc0031933d93ea3d0c6db094"
+    },
+    {
+      "camera_id": "camera_06",
+      "source_type": "rtsp",
+      "frame_seq": 174,
+      "width": 1920,
+      "height": 1080,
+      "detections": [],
+      "inference_latency_ms": 65.5681999924127,
+      "updated_at": "2026-10-23T09:40:05.216378+00:00",
+      "jpeg_file": "camera_06_frame_174.jpg",
+      "jpeg_sha256": "42b6e3f0dbc426e9fa85ba43b2af8249c74339f69b8a4a0e66fc4d65b6abaafb"
+    }
+  ]
+}

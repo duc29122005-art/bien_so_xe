@@ -1,0 +1,31 @@
+# Environment variables with ALPR_ prefix override these documented defaults.
+frame_buffer_size: 1
+open_timeout_ms: 5000
+read_timeout_ms: 5000
+reconnect_initial_seconds: 1
+reconnect_max_seconds: 30
+reconnect_jitter_fraction: 0.2
+shutdown_timeout_seconds: 6
+read_failure_limit: 5
+max_batch_size: 1
+batch_timeout_ms: 30
+scheduler_poll_ms: 2
+max_frame_age_seconds: 0.7
+detector_model_path: models/license-plate-finetune-v1m.pt
+detector_device: "0"
+detector_image_size: 960
+detector_confidence: 0.25
+detector_iou: 0.40
+detector_max_detections: 100
+detector_geometry_filter: true
+# Start benchmarks in FP32. Enable only after FP16 quality validation on CUDA.
+detector_half: false
+# Notebook comparison profile; tiled inference is intentionally not in realtime MVP.
+notebook_confidence: 0.10
+notebook_full_image_size: 1600
+notebook_tile_image_size: 1280
+viewer_max_width: 1280
+viewer_fps: 2
+viewer_jpeg_quality: 80
+viewer_stale_seconds: 5
+

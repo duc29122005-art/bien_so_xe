@@ -1,0 +1,178 @@
+{
+  "source_type": "rtsp",
+  "profile": "fast",
+  "image_size": 960,
+  "confidence": 0.25,
+  "batch_size_configured": 1,
+  "camera_count": 6,
+  "target_fps": 5.0,
+  "device": "0",
+  "duration_seconds": 30.0,
+  "half": true,
+  "metrics": {
+    "state": "running",
+    "error": null,
+    "inference_errors": 0,
+    "total_inference_fps": 26.724797816761416,
+    "last_batch_size": 1,
+    "last_inference_latency_ms": 34.91800001938827,
+    "average_inference_latency_ms": 29.15114246618761,
+    "p50_inference_latency_ms": 28.745599993271753,
+    "p95_inference_latency_ms": 37.38069999963045,
+    "average_frame_age_ms": 23.961394768320478,
+    "p95_frame_age_ms": 62.000000005355105,
+    "average_batch_size": 1.0,
+    "average_scheduler_collect_ms": 0.046056786653264466,
+    "average_annotation_ms": 18.710674452157793,
+    "p95_annotation_ms": 22.857100004330277,
+    "p95_end_to_end_ms": 94.00000001187436,
+    "idle_wait_count": 124,
+    "idle_wait_ms": 1329.77060021949,
+    "annotation_skipped": 528,
+    "cameras": {
+      "camera_01": {
+        "submitted": 135,
+        "processed": 134,
+        "actual_ai_fps": 4.459679834926562,
+        "stale_dropped": 1
+      },
+      "camera_02": {
+        "submitted": 133,
+        "processed": 133,
+        "actual_ai_fps": 4.426398642128603,
+        "stale_dropped": 0
+      },
+      "camera_03": {
+        "submitted": 133,
+        "processed": 133,
+        "actual_ai_fps": 4.426398642128603,
+        "stale_dropped": 0
+      },
+      "camera_04": {
+        "submitted": 133,
+        "processed": 133,
+        "actual_ai_fps": 4.426398642128603,
+        "stale_dropped": 0
+      },
+      "camera_05": {
+        "submitted": 134,
+        "processed": 134,
+        "actual_ai_fps": 4.459679834926562,
+        "stale_dropped": 0
+      },
+      "camera_06": {
+        "submitted": 135,
+        "processed": 135,
+        "actual_ai_fps": 4.4929610277245215,
+        "stale_dropped": 0
+      }
+    }
+  },
+  "camera_statuses": [
+    {
+      "camera_id": "camera_01",
+      "name": "Gate 1",
+      "nvr_id": "NVR-01",
+      "source_type": "rtsp",
+      "enabled": true,
+      "online": true,
+      "state": "online",
+      "frames_received": 1283,
+      "received_fps": 24.59,
+      "dropped_frames": 1282,
+      "reconnect_count": 0,
+      "last_frame_at": 1792747637.1829245,
+      "last_error": null
+    },
+    {
+      "camera_id": "camera_02",
+      "name": "Gate 2",
+      "nvr_id": "NVR-01",
+      "source_type": "rtsp",
+      "enabled": true,
+      "online": true,
+      "state": "online",
+      "frames_received": 1173,
+      "received_fps": 22.48,
+      "dropped_frames": 1172,
+      "reconnect_count": 0,
+      "last_frame_at": 1792747637.17253,
+      "last_error": null
+    },
+    {
+      "camera_id": "camera_03",
+      "name": "Channel 3",
+      "nvr_id": "NVR-01",
+      "source_type": "rtsp",
+      "enabled": true,
+      "online": true,
+      "state": "online",
+      "frames_received": 764,
+      "received_fps": 14.64,
+      "dropped_frames": 763,
+      "reconnect_count": 0,
+      "last_frame_at": 1792747637.1841433,
+      "last_error": null
+    },
+    {
+      "camera_id": "camera_04",
+      "name": "Channel 4",
+      "nvr_id": "NVR-01",
+      "source_type": "rtsp",
+      "enabled": true,
+      "online": true,
+      "state": "online",
+      "frames_received": 1060,
+      "received_fps": 20.32,
+      "dropped_frames": 1059,
+      "reconnect_count": 0,
+      "last_frame_at": 1792747637.1555362,
+      "last_error": null
+    },
+    {
+      "camera_id": "camera_05",
+      "name": "Channel 5",
+      "nvr_id": "NVR-01",
+      "source_type": "rtsp",
+      "enabled": true,
+      "online": true,
+      "state": "online",
+      "frames_received": 841,
+      "received_fps": 16.12,
+      "dropped_frames": 840,
+      "reconnect_count": 0,
+      "last_frame_at": 1792747637.17253,
+      "last_error": null
+    },
+    {
+      "camera_id": "camera_06",
+      "name": "Channel 6",
+      "nvr_id": "NVR-01",
+      "source_type": "rtsp",
+      "enabled": true,
+      "online": true,
+      "state": "online",
+      "frames_received": 939,
+      "received_fps": 18.0,
+      "dropped_frames": 938,
+      "reconnect_count": 0,
+      "last_frame_at": 1792747637.1851401,
+      "last_error": null
+    }
+  ],
+  "gpu": {
+    "samples": [
+      {
+        "utilization_percent": 36.0,
+        "memory_used_mib": 273.0
+      },
+      {
+        "utilization_percent": 31.0,
+        "memory_used_mib": 273.0
+      }
+    ],
+    "average_utilization_percent": 33.5,
+    "peak_memory_used_mib": 273.0
+  },
+  "system_cpu_percent_at_end": 50.5
+}

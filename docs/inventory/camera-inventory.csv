@@ -1,0 +1,7 @@
+camera_id,name,nvr_id,nvr_brand,channel,location,codec,resolution,source_fps,target_fps,roi,notes
+camera_01,Channel 1,NVR-01,,1,,hevc,1920x1080,25,5,,RTSP probe OK 2026-10-23
+camera_02,Channel 2,NVR-01,,2,,hevc,1920x1080,25,5,,RTSP probe OK 2026-10-23
+camera_03,Channel 3,NVR-01,,3,,hevc,1920x1080,25,5,,RTSP probe OK 2026-10-23
+camera_04,Channel 4,NVR-01,,4,,hevc,1920x1080,25,5,,RTSP probe OK 2026-10-23
+camera_05,Channel 5,NVR-01,,5,,hevc,1920x1080,25,5,,RTSP probe OK 2026-10-23
+camera_06,Channel 6,NVR-01,,6,,hevc,1920x1080,25,5,,RTSP probe OK 2026-10-23

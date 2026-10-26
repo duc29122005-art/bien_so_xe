@@ -1,0 +1,8 @@
+nvrs:
+  NVR-01:
+    - {id: camera_01, name: Channel 1, nvr_id: NVR-01, rtsp_url: "${CAMERA_01_URL}", target_fps: 5}
+    - {id: camera_02, name: Channel 2, nvr_id: NVR-01, rtsp_url: "${CAMERA_02_URL}", target_fps: 5}
+    - {id: camera_03, name: Channel 3, nvr_id: NVR-01, rtsp_url: "${CAMERA_03_URL}", target_fps: 5}
+    - {id: camera_04, name: Channel 4, nvr_id: NVR-01, rtsp_url: "${CAMERA_04_URL}", target_fps: 5}
+    - {id: camera_05, name: Channel 5, nvr_id: NVR-01, rtsp_url: "${CAMERA_05_URL}", target_fps: 5}
+    - {id: camera_06, name: Channel 6, nvr_id: NVR-01, rtsp_url: "${CAMERA_06_URL}", target_fps: 5}
