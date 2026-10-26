@@ -11,3 +11,6 @@ docs/benchmarks/source-probes.csv
 models/*.pt
 models/*.onnx
 models/*.engine
+*.jpg
+*.jpeg
+*.png
